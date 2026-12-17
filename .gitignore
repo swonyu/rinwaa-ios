@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+Evidence/NativeRuns/**/DerivedData/
+Evidence/NativeRuns/**/*.xcresult/
+Evidence/NativeRuns/**/*.app/

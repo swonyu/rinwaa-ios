@@ -1,0 +1,630 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1300600F42D2DE8A55019868 /* PrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F6655522D2FB01DFA221B52 /* PrivacyView.swift */; };
+		14B2ECD754CE279AFE44BC8D /* Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B0252ECA3CF4F61004993B3 /* Language.swift */; };
+		22285CB6C123780ECE853558 /* PrototypeSafety.swift in Sources */ = {isa = PBXBuildFile; fileRef = B62FAD6ED42CE8F5FADC7D9B /* PrototypeSafety.swift */; };
+		28BEA795A693117AA4DC528D /* SaudiNumber.swift in Sources */ = {isa = PBXBuildFile; fileRef = D385048E37D1B4EA3BD4D60B /* SaudiNumber.swift */; };
+		6F4CEB3BFFCD3123907A7387 /* CallerIDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC4465DC8663D9C4EE7F7B47 /* CallerIDView.swift */; };
+		73558143DDE0ABABE9F2EB0B /* RinwaaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE755F2190A955FFD16E8B4 /* RinwaaUITests.swift */; };
+		75DBDD3D7EF8EE6F8504DA45 /* DemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BE28B36C231410DA6C0C22 /* DemoView.swift */; };
+		8F52E56241234BCC1A25533C /* Rinwaa-Mark.svg in Resources */ = {isa = PBXBuildFile; fileRef = 4304F8A81A6065E664F0DBF4 /* Rinwaa-Mark.svg */; };
+		9D7BB085FF75533A7842137F /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292E80BD3914E6911CBD5F51 /* SearchView.swift */; };
+		A1A81C879F9AA9DED189C80B /* RinwaaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230091092307ABC54CCF0E27 /* RinwaaApp.swift */; };
+		A5B5FA004A3F438478DFE261 /* SingleNumberPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B1BCE512AFCEBA693F0A77A /* SingleNumberPicker.swift */; };
+		AD858E17DD5163F005040BB6 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7EDA835D21C8D14BD80F3C26 /* InfoPlist.strings */; };
+		B22C82CFE2ED4EF1AD7345A0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E67D5713A3A852294FACBDB7 /* Assets.xcassets */; };
+		BB81E78C6C575FFF98FBAB2D /* CallDirectoryHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F9CCBB99C27F70F72DAFBCF /* CallDirectoryHandler.swift */; };
+		D42AF48ECA5B432BA3220D44 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6040EFC7FB91A7CF1D02E855 /* PrivacyInfo.xcprivacy */; };
+		DD8CE696ECAC2B77E7D3C070 /* RinwaaCallerDirectory.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C8691781BBEE737029FEBE3A /* RinwaaCallerDirectory.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E02984CF25940769C39A028D /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D69DBC0B7C74626D37586062 /* AppModel.swift */; };
+		F18FAFA7BB75579ADC0267C6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C96A7FAE5E5AE6E8FB9D1DC6 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7EB8405CD20627378EC725FE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DD9E14586B2158C1B91F2DEC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 16172016632F0218E7EE895B;
+			remoteInfo = Rinwaa;
+		};
+		865EF9F82CE1007D77ABAEE1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DD9E14586B2158C1B91F2DEC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 93D45F703398ADE05D2B5D78;
+			remoteInfo = RinwaaCallerDirectory;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		740AA7133F625626E8F95767 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DD8CE696ECAC2B77E7D3C070 /* RinwaaCallerDirectory.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1A19A307C4745F332631AD3E /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		1B0252ECA3CF4F61004993B3 /* Language.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Language.swift; sourceTree = "<group>"; };
+		1DAA3FE8EBD09EAEFE075990 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		230091092307ABC54CCF0E27 /* RinwaaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RinwaaApp.swift; sourceTree = "<group>"; };
+		292E80BD3914E6911CBD5F51 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		4304F8A81A6065E664F0DBF4 /* Rinwaa-Mark.svg */ = {isa = PBXFileReference; path = "Rinwaa-Mark.svg"; sourceTree = "<group>"; };
+		4F9CCBB99C27F70F72DAFBCF /* CallDirectoryHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallDirectoryHandler.swift; sourceTree = "<group>"; };
+		52BE28B36C231410DA6C0C22 /* DemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoView.swift; sourceTree = "<group>"; };
+		5F6655522D2FB01DFA221B52 /* PrivacyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyView.swift; sourceTree = "<group>"; };
+		6040EFC7FB91A7CF1D02E855 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		6E3B18B7F2CB7C07457DBE44 /* RinwaaUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RinwaaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7AE755F2190A955FFD16E8B4 /* RinwaaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RinwaaUITests.swift; sourceTree = "<group>"; };
+		8B1BCE512AFCEBA693F0A77A /* SingleNumberPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleNumberPicker.swift; sourceTree = "<group>"; };
+		B62FAD6ED42CE8F5FADC7D9B /* PrototypeSafety.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrototypeSafety.swift; sourceTree = "<group>"; };
+		C8691781BBEE737029FEBE3A /* RinwaaCallerDirectory.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RinwaaCallerDirectory.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C96A7FAE5E5AE6E8FB9D1DC6 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		CBC123654F5596F8A48C1013 /* Rinwaa.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Rinwaa.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D385048E37D1B4EA3BD4D60B /* SaudiNumber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaudiNumber.swift; sourceTree = "<group>"; };
+		D69DBC0B7C74626D37586062 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		E67D5713A3A852294FACBDB7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EC4465DC8663D9C4EE7F7B47 /* CallerIDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallerIDView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4DCA7E9BE33CB0F584E58F4C /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B62FAD6ED42CE8F5FADC7D9B /* PrototypeSafety.swift */,
+				D385048E37D1B4EA3BD4D60B /* SaudiNumber.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		506A809CBE7675B0829F6700 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E67D5713A3A852294FACBDB7 /* Assets.xcassets */,
+				C96A7FAE5E5AE6E8FB9D1DC6 /* PrivacyInfo.xcprivacy */,
+				4304F8A81A6065E664F0DBF4 /* Rinwaa-Mark.svg */,
+				7EDA835D21C8D14BD80F3C26 /* InfoPlist.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		59484A2A639E8207E2AF1C35 = {
+			isa = PBXGroup;
+			children = (
+				BD4F7C52B8DE76E1E1DF2DFB /* App */,
+				4DCA7E9BE33CB0F584E58F4C /* Core */,
+				7F5E73542EA6A466D799BB12 /* Extension */,
+				506A809CBE7675B0829F6700 /* Resources */,
+				E5815FF99AA6BE6F9C816A54 /* UITests */,
+				DBA61E381E3E0F668815C16A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7F5E73542EA6A466D799BB12 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				4F9CCBB99C27F70F72DAFBCF /* CallDirectoryHandler.swift */,
+				6040EFC7FB91A7CF1D02E855 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		BD4F7C52B8DE76E1E1DF2DFB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D69DBC0B7C74626D37586062 /* AppModel.swift */,
+				EC4465DC8663D9C4EE7F7B47 /* CallerIDView.swift */,
+				52BE28B36C231410DA6C0C22 /* DemoView.swift */,
+				1B0252ECA3CF4F61004993B3 /* Language.swift */,
+				5F6655522D2FB01DFA221B52 /* PrivacyView.swift */,
+				230091092307ABC54CCF0E27 /* RinwaaApp.swift */,
+				292E80BD3914E6911CBD5F51 /* SearchView.swift */,
+				8B1BCE512AFCEBA693F0A77A /* SingleNumberPicker.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DBA61E381E3E0F668815C16A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CBC123654F5596F8A48C1013 /* Rinwaa.app */,
+				C8691781BBEE737029FEBE3A /* RinwaaCallerDirectory.appex */,
+				6E3B18B7F2CB7C07457DBE44 /* RinwaaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E5815FF99AA6BE6F9C816A54 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				7AE755F2190A955FFD16E8B4 /* RinwaaUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		16172016632F0218E7EE895B /* Rinwaa */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D34BAFA077C01474EDDFA76 /* Build configuration list for PBXNativeTarget "Rinwaa" */;
+			buildPhases = (
+				DE1599804684BEBCE59B0358 /* Sources */,
+				C137FE52B8FB9A21CB6625BA /* Resources */,
+				740AA7133F625626E8F95767 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6D697E3B54CBC53811BB86DB /* PBXTargetDependency */,
+			);
+			name = Rinwaa;
+			packageProductDependencies = (
+			);
+			productName = Rinwaa;
+			productReference = CBC123654F5596F8A48C1013 /* Rinwaa.app */;
+			productType = "com.apple.product-type.application";
+		};
+		93D45F703398ADE05D2B5D78 /* RinwaaCallerDirectory */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E00181130FC3290937417D28 /* Build configuration list for PBXNativeTarget "RinwaaCallerDirectory" */;
+			buildPhases = (
+				F42C5544FE9C70B4F52AAA9C /* Sources */,
+				57A973D48A81F66661D30C20 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RinwaaCallerDirectory;
+			packageProductDependencies = (
+			);
+			productName = RinwaaCallerDirectory;
+			productReference = C8691781BBEE737029FEBE3A /* RinwaaCallerDirectory.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B782F5B5E62EAB6C05C91796 /* RinwaaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 904CDAA695A394070FD58E77 /* Build configuration list for PBXNativeTarget "RinwaaUITests" */;
+			buildPhases = (
+				1CF2C8A590EF0D756350D5D3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D22CD26A225CCCC2DC33FE85 /* PBXTargetDependency */,
+			);
+			name = RinwaaUITests;
+			packageProductDependencies = (
+			);
+			productName = RinwaaUITests;
+			productReference = 6E3B18B7F2CB7C07457DBE44 /* RinwaaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DD9E14586B2158C1B91F2DEC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					16172016632F0218E7EE895B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					93D45F703398ADE05D2B5D78 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					B782F5B5E62EAB6C05C91796 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+						TestTargetID = 16172016632F0218E7EE895B;
+					};
+				};
+			};
+			buildConfigurationList = AEFA1EF6AC129054A3F63F44 /* Build configuration list for PBXProject "Rinwaa" */;
+			developmentRegion = ar;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ar,
+				en,
+			);
+			mainGroup = 59484A2A639E8207E2AF1C35;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DBA61E381E3E0F668815C16A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				16172016632F0218E7EE895B /* Rinwaa */,
+				93D45F703398ADE05D2B5D78 /* RinwaaCallerDirectory */,
+				B782F5B5E62EAB6C05C91796 /* RinwaaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		57A973D48A81F66661D30C20 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D42AF48ECA5B432BA3220D44 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C137FE52B8FB9A21CB6625BA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B22C82CFE2ED4EF1AD7345A0 /* Assets.xcassets in Resources */,
+				AD858E17DD5163F005040BB6 /* InfoPlist.strings in Resources */,
+				F18FAFA7BB75579ADC0267C6 /* PrivacyInfo.xcprivacy in Resources */,
+				8F52E56241234BCC1A25533C /* Rinwaa-Mark.svg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1CF2C8A590EF0D756350D5D3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73558143DDE0ABABE9F2EB0B /* RinwaaUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE1599804684BEBCE59B0358 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E02984CF25940769C39A028D /* AppModel.swift in Sources */,
+				6F4CEB3BFFCD3123907A7387 /* CallerIDView.swift in Sources */,
+				75DBDD3D7EF8EE6F8504DA45 /* DemoView.swift in Sources */,
+				14B2ECD754CE279AFE44BC8D /* Language.swift in Sources */,
+				1300600F42D2DE8A55019868 /* PrivacyView.swift in Sources */,
+				22285CB6C123780ECE853558 /* PrototypeSafety.swift in Sources */,
+				A1A81C879F9AA9DED189C80B /* RinwaaApp.swift in Sources */,
+				28BEA795A693117AA4DC528D /* SaudiNumber.swift in Sources */,
+				9D7BB085FF75533A7842137F /* SearchView.swift in Sources */,
+				A5B5FA004A3F438478DFE261 /* SingleNumberPicker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F42C5544FE9C70B4F52AAA9C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB81E78C6C575FFF98FBAB2D /* CallDirectoryHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6D697E3B54CBC53811BB86DB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 93D45F703398ADE05D2B5D78 /* RinwaaCallerDirectory */;
+			targetProxy = 865EF9F82CE1007D77ABAEE1 /* PBXContainerItemProxy */;
+		};
+		D22CD26A225CCCC2DC33FE85 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 16172016632F0218E7EE895B /* Rinwaa */;
+			targetProxy = 7EB8405CD20627378EC725FE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		7EDA835D21C8D14BD80F3C26 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1DAA3FE8EBD09EAEFE075990 /* ar */,
+				1A19A307C4745F332631AD3E /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		14A7E00ADE9744AC7C37C40E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4F3BEB422DD8A07937B4689B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.rinwaa.dev;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		85A7140AA3A470111C38FE30 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.salehalayed.rinwaa.dev.caller-directory";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		984C0BDD3D48EE752B6D7DCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9AEA01D2FA4F8457B0627D74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.rinwaa.dev;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A145E6C8A2B8632E2509B06F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.rinwaa.dev.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Rinwaa;
+			};
+			name = Debug;
+		};
+		D93BC9E3287FB8CCE88CB9C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.salehalayed.rinwaa.dev.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Rinwaa;
+			};
+			name = Release;
+		};
+		E47E8EC6C44099E526A85898 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.salehalayed.rinwaa.dev.caller-directory";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4D34BAFA077C01474EDDFA76 /* Build configuration list for PBXNativeTarget "Rinwaa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9AEA01D2FA4F8457B0627D74 /* Debug */,
+				4F3BEB422DD8A07937B4689B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		904CDAA695A394070FD58E77 /* Build configuration list for PBXNativeTarget "RinwaaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A145E6C8A2B8632E2509B06F /* Debug */,
+				D93BC9E3287FB8CCE88CB9C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AEFA1EF6AC129054A3F63F44 /* Build configuration list for PBXProject "Rinwaa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				984C0BDD3D48EE752B6D7DCB /* Debug */,
+				14A7E00ADE9744AC7C37C40E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E00181130FC3290937417D28 /* Build configuration list for PBXNativeTarget "RinwaaCallerDirectory" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85A7140AA3A470111C38FE30 /* Debug */,
+				E47E8EC6C44099E526A85898 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DD9E14586B2158C1B91F2DEC /* Project object */;
+}
